@@ -2,6 +2,14 @@
 
 A macOS menu-bar app for a Vial-flashed Corne keyboard. Hold a key and Peek shows your current layer as an on-screen overlay. Keys light up as you press them.
 
+![Peek showing the base layer](docs/base.png)
+
+| Symbols | Media |
+|---|---|
+| ![Symbols layer](docs/symbols.png) | ![Media layer](docs/media.png) |
+| **Fun** (launcher actions) | **Go** (AeroSpace workspaces) |
+| ![Fun layer](docs/fun.png) | ![Go layer](docs/go.png) |
+
 ## Build and install
 
 Requires macOS 14+ on Apple silicon and the Xcode command-line tools (`xcode-select --install`).
